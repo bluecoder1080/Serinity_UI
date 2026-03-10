@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- Maple leaf shape -->
+  <g fill="#f59e0b" opacity="0.92">
+    <path d="M50,10 L55,30 L70,20 L60,38 L80,35 L65,50 L75,68 L55,60 L50,80 L45,60 L25,68 L35,50 L20,35 L40,38 L30,20 L45,30 Z"/>
+  </g>
+  <!-- Stem -->
+  <line x1="50" y1="80" x2="50" y2="92" stroke="#d97706" stroke-width="2" opacity="0.7"/>
+  <!-- Vein highlight -->
+  <line x1="50" y1="80" x2="50" y2="15" stroke="#fcd34d" stroke-width="0.7" opacity="0.35"/>
+</svg>
